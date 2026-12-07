@@ -4,3 +4,4 @@ EV-0003 | admin | ALTA_INSCRIPCION | Código=312; socio=113; clase=201
 EV-0004 | admin | MODIFICACION_INSCRIPCION | Código=312
 EV-0005 | admin | BAJA_SOCIO | Código=113; inscripciones eliminadas=1
 EV-0006 | admin | CIERRE_SESION | Fin de sesión
+EV-0007 | admin | ACCESO_EXITOSO | contraseña
